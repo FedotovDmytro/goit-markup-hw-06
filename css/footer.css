@@ -201,6 +201,10 @@
     align-items: flex-start;
   }
 
+  .footer-socials .socials {
+    justify-content: flex-start;
+  }
+
   .right {
     flex: 0 0 100%;
     align-items: flex-start;
