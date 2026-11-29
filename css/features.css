@@ -39,6 +39,9 @@
 }
 
 @media (min-width: 768px) {
+  .features-title {
+    text-align: left;
+  }
   .title-features {
     flex-direction: row;
     flex-wrap: wrap;
